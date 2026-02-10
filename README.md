@@ -1,10 +1,10 @@
-# Student Management REST API 🔐🐍
+# Student Management REST API 
 
 A backend REST API built using **Flask**, **SQLAlchemy**, and **JWT Authentication** to manage student records securely. This project demonstrates real-world backend development concepts such as CRUD operations, authentication, authorization, and database integration.
 
 ---
 
-## 🚀 Features
+## Features
 
 * User Registration & Login
 * JWT-based Authentication
@@ -20,7 +20,7 @@ A backend REST API built using **Flask**, **SQLAlchemy**, and **JWT Authenticati
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 * **Language:** Python
 * **Framework:** Flask
@@ -31,7 +31,7 @@ A backend REST API built using **Flask**, **SQLAlchemy**, and **JWT Authenticati
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 student_api/
@@ -47,7 +47,7 @@ student_api/
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### 1️⃣ Clone the Repository
 
@@ -84,7 +84,7 @@ http://127.0.0.1:5000/
 
 ---
 
-## 🔐 Authentication Flow (JWT)
+##  Authentication Flow (JWT)
 
 ### ▶ Register User
 
@@ -118,7 +118,7 @@ Response:
 
 ---
 
-## 📌 Using Protected APIs
+##  Using Protected APIs
 
 For all protected routes, add the following header:
 
@@ -128,7 +128,7 @@ Authorization: Bearer <JWT_TOKEN>
 
 ---
 
-## 📚 Student APIs
+##  Student APIs
 
 ### ➕ Create Student
 
@@ -163,7 +163,7 @@ Authorization: Bearer <JWT_TOKEN>
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 All APIs were tested using **Postman** by validating:
 
@@ -174,7 +174,7 @@ All APIs were tested using **Postman** by validating:
 
 ---
 
-## 🧠 What I Learned
+##  What I Learned
 
 * Designing RESTful APIs
 * Using Flask Blueprints
@@ -184,7 +184,7 @@ All APIs were tested using **Postman** by validating:
 
 ---
 
-## 🎯 Future Improvements
+##  Future Improvements
 
 * Password hashing (bcrypt)
 * Role-based access (Admin/User)
@@ -194,7 +194,7 @@ All APIs were tested using **Postman** by validating:
 
 ---
 
-## 👤 Author
+##  Author
 
 Raghunathan K
 Python Developer | Fresher
